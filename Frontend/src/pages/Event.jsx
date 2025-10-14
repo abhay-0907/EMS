@@ -51,7 +51,7 @@ const Events = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen font-[poppinsRegular]">
       <Navbar />
 
       <div className="pt-24 pb-20 container mx-auto px-4">
@@ -59,11 +59,11 @@ const Events = () => {
         <div className="mb-12">
           <h1 className="text-5xl font-bold mb-4">
             Discover{" "}
-            <span className="bg-gradient-to-r from-purple-500 to-indigo-600 bg-clip-text text-transparent">
+            <span className="">
               Events
             </span>
           </h1>
-          <p className="text-xl text-gray-500">Find and book amazing events happening around you.</p>
+          <p className="text-xl text-gray-600">Find and book amazing events happening around you.</p>
         </div>
 
         {/* Search and Filter */}
@@ -75,7 +75,7 @@ const Events = () => {
               placeholder="Search events..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="pl-12 pr-4 py-3 border rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-purple-500"
+              className="pl-12 pr-4 py-3 border rounded-lg w-full focus:outline-none focus:ring-1 focus:ring-blue-600"
             />
           </div>
 
@@ -87,8 +87,8 @@ const Events = () => {
                 onClick={() => setSelectedCategory(category)}
                 className={`px-4 py-2 rounded-full text-sm font-medium border ${
                   selectedCategory === category
-                    ? "bg-purple-600 text-white border-purple-600"
-                    : "border-gray-300 text-gray-700 hover:bg-gray-100"
+                    ? "bg-blue-700 text-white border-blue-700"
+                    : "border-gray-300 text-gray-700 hover:bg-blue-700 hover:text-white"
                 }`}
               >
                 {category}

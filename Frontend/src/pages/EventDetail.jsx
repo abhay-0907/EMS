@@ -49,7 +49,7 @@ const EventDetail = () => {
 
   if (!event) {
     return (
-      <div className="min-h-screen bg-background">
+      <div className="min-h-screen">
         <Navbar />
         <div className="container mx-auto px-4 py-32 text-center">
           <h1 className="text-4xl font-bold mb-4">Event Not Found</h1>
@@ -96,7 +96,7 @@ const EventDetail = () => {
     return event < today;
   };
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen font-[poppinsRegular]">
       <Navbar />
 
       <div className="pb-20">
@@ -106,7 +106,7 @@ const EventDetail = () => {
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
           <div className="absolute bottom-0 left-0 right-0">
             <div className="container mx-auto px-4 pb-8">
-              <h1 className="text-5xl font-bold mb-4">{event.title}</h1>
+              <h1 className="text-6xl font-black mb-4">{event.title}</h1>
               <p className="text-xl text-muted-foreground max-w-3xl">{event.description}</p>
             </div>
           </div>
@@ -188,7 +188,7 @@ const EventDetail = () => {
                     }
                     className={`w-full py-3 rounded-lg font-semibold ${event.participants?.includes(user?._id) || isEventPassed(event.date)
                         ? "bg-red-800/90 text-white cursor-not-allowed"
-                        : "bg-blue-500 text-white font-bold hover:bg-blue-600"
+                        : "bg-blue-700 text-white font-black hover:bg-blue-600"
                       }`}
                   >
                     {event.participants?.includes(user?._id)

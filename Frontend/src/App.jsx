@@ -13,7 +13,7 @@ import { AuthContext } from './contexts/AuthContext'
 import {Navigate} from 'react-router-dom'
 import EventDetail from './pages/EventDetail'
 import CreateEvent from './pages/CreateEvent'
-
+import About from './pages/About'
 function App() {
 
   const { user } = useContext(AuthContext)
@@ -30,6 +30,7 @@ function App() {
       <Route path='/events/:id' element={<EventDetail/>}/>
       <Route path='/profile' element={<Profile />} />
       <Route path='/createevent' element={<CreateEvent />} />
+      <Route path='/about' element={<About />} />
       <Route path='*' element={<NotFound/>}/>
     </Routes>
   )

@@ -35,27 +35,27 @@ const  Navbar = () => {
   }, []);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 backdrop-blur-lg shadow-lg font-[poppinsRegular] ">
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-17 ">
 
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 rounded-lg bg-gradient-primary flex items-center justify-center transform group-hover:scale-110 transition-transform">
-              <Calendar className="w-6 h-6 text-primary-foreground" />
+            <div className="w-10 h-10 rounded-lg flex items-center justify-center transform group-hover:scale-110 transition-transform">
+              <Calendar className="w-6 h-6" />
             </div>
-            <span className="text-xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+            <span className="text-2xl font-black">
               EventFlow
             </span>
           </Link>
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden font-black md:flex items-center gap-8">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-medium transition-colors hover:text-primary ${
-                  isActive(link.path) ? "text-primary" : "text-muted-foreground"
+                className={`hover:text-blue-700  ${
+                  isActive(link.path) ? "text-blue-700" : ""
                 }`}
               >
                 {link.name}
@@ -67,10 +67,10 @@ const  Navbar = () => {
           <div className="hidden md:flex items-center gap-3">
             {!user && (
               <>
-                <button >
+                <button className="bg-blue-700 px-4 py-2 rounded-md text-white font-black ">
                   <Link to="/Login">Login</Link>
                 </button>
-                <button >
+                <button className="font-black hover:bg-blue-700 px-4 py-2 rounded-md hover:text-white " >
                   <Link to="/Register">Get Started</Link>
                 </button>
               </>
@@ -79,13 +79,13 @@ const  Navbar = () => {
               <div className="relative" ref={profileRef}>
                 <button
                   onClick={() => setProfileDropdown((open) => !open)}
-                  className="w-10 h-10 rounded-full bg-purple-500 text-white flex items-center justify-center font-bold text-lg"
+                  className="w-10 h-10 rounded-full bg-blue-700 text-white flex items-center justify-center font-bold text-lg"
                   aria-label="Profile"
                 >
                   {getInitial(user.name)}
                 </button>
                 {profileDropdown && (
-                  <div className="absolute right-0 mt-2 w-44 bg-white rounded-lg shadow-lg z-50 py-2">
+                  <div className="absolute right-0 mt-2 w-44 bg-transparent rounded-lg shadow-lg z-50 py-2">
                     <div className="px-4 py-2 text-xs text-gray-600">{user.name}</div>
                     <Link
                       to="/profile"
@@ -147,10 +147,10 @@ const  Navbar = () => {
               ))}
               {!user && (
                 <div className="flex flex-col gap-2 pt-2">
-                  <button variant="ghost" aschild="true" onClick={() => setMobileMenuOpen(false)}>
+                  <button className="bg-blue-700 px-4 py-2 rounded-md text-white font-black" onClick={() => setMobileMenuOpen(false)}>
                     <Link to="/Login">Login</Link>
                   </button>
-                  <button variant="default" aschild="true" onClick={() => setMobileMenuOpen(false)}>
+                  <button className="bg-blue-700 px-4 py-2 rounded-md text-white font-black" onClick={() => setMobileMenuOpen(false)}>
                     <Link to="/Register">Get Started</Link>
                   </button>
                 </div>
@@ -158,7 +158,7 @@ const  Navbar = () => {
               {user && (
                 <div className="pt-2">
                   <button
-                    className="w-10 h-10 rounded-full bg-purple-500 text-white flex items-center justify-center font-bold text-lg mb-2"
+                    className="w-10 h-10 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-lg mb-2"
                     onClick={() => setProfileDropdown((open) => !open)}
                   >
                     {getInitial(user.name)}

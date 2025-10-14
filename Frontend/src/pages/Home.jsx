@@ -99,19 +99,19 @@ const Home = () => {
       </div>
       
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden font-[poppinsRegular] pt-16">
         {/* Background Image with Gradient Overlay */}
         <div className="absolute inset-0 z-0">
-          <img 
+          {/* <img 
             src={heroImage} 
             alt="Events" 
             className="w-full h-full object-cover opacity-40"
-          />
+          /> */}
           <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/60" />
         </div>
 
         {/* Hero Content */}
-        <div className="container mx-auto px-4 relative z-10">
+        <div className="container mx-auto px-4 relative z-10 ">
           <div className="max-w-3xl">
             <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
               Create <span className="">Unforgettable</span> Events
@@ -119,12 +119,12 @@ const Home = () => {
             <p className="text-xl md:text-2xl text-muted-foreground mb-8 leading-relaxed">
               Professional event management platform for creating, managing, and experiencing amazing events.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <button className="outline-1 text-white outline-blue-500 p-2 text-md font-bold rounded-md bg-blue-600">
+            <div className="flex justify-center sm:justify-start sm:flex-row gap-4">
+              <button className=" text-white py-2 px-4 text-md font-black rounded-md bg-blue-700">
                 <Link to="/events">Browse Events</Link>
               </button>
-              <button className="outline-1 text-white outline-blue-500 p-2 text-md font-bold rounded-md bg-blue-600">
-                <Link to="/admin/dashboard">Create Event</Link>
+              <button className="px-4 py-2 text-md font-black rounded-md hover:bg-blue-700 hover:text-white">
+                <Link to="/createevent">Create Event</Link>
               </button>
             </div>
           </div>
@@ -132,7 +132,7 @@ const Home = () => {
       </section>
 
       {/* Features Section */}
-      <section className="py-20 bg-muted/30">
+      <section className="py-20  font-[poppinsRegular]">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold mb-4">Why Choose EventFlow?</h2>
@@ -141,7 +141,7 @@ const Home = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 font-[poppinsRegular]">
             {features.map((feature, index) => (
               <div
                 key={index}
@@ -159,7 +159,7 @@ const Home = () => {
       </section>
 
       {/* Featured Events Section */}
-      <section className="py-20">
+      <section className="py-20  font-[poppinsRegular]">
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between mb-12">
             <div>
@@ -174,7 +174,7 @@ const Home = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {events.map((event) => (
+            {events.slice(0,3).map((event) => (
               <EventCard
               key={event._id}              // ✅ use _id instead of id
               id={event._id}               // ✅ explicitly pass id prop
@@ -192,7 +192,7 @@ const Home = () => {
           </div>
 
           <div className="text-center mt-8 md:hidden">
-            <button variant="outline" asChild>
+            <button className="hover:text-blue-700">
               <Link to="/events">View All Events</Link>
             </button>
           </div>
@@ -200,7 +200,7 @@ const Home = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20  relative overflow-hidden">
+      <section className="font-[poppinsRegular] py-20  relative overflow-hidden">
         <div className="absolute inset-0 ] " />
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center ">

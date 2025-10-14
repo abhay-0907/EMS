@@ -3,7 +3,7 @@ import { Calendar, Mail, Phone, MapPin } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="border-t border-border mt-20">
+    <footer className="border-t border-border mt-20 font-[poppinsRegular]">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
@@ -62,19 +62,19 @@ const Footer = () => {
                 <Mail className="w-4 h-4" />
                 <span>info@eventflow.com</span>
               </li>
-              <li className="flex items-center gap-2">
+              {/* <li className="flex items-center gap-2">
                 <Phone className="w-4 h-4" />
                 <span>+1 (555) 123-4567</span>
-              </li>
-              <li className="flex items-center gap-2">
+              </li> */}
+              {/* <li className="flex items-center gap-2">
                 <MapPin className="w-4 h-4" />
                 <span>123 Event Street, NY</span>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>
 
-        <div className="border-t border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
+        <div className="border- border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
           <p>&copy; {new Date().getFullYear()} EventFlow. All rights reserved.</p>
         </div>
       </div>

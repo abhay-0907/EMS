@@ -1,5 +1,4 @@
 
-
 import { Target, Users, Award, Zap } from "lucide-react";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
@@ -32,14 +31,14 @@ const About = () => {
     <div className="min-h-screen bg-background">
       <Navbar />
       
-      <div className="pt-24 pb-20">
+      <div className="pt-24 pb-20 font-[poppinsRegular] ">
         <div className="container mx-auto px-4">
           {/* Hero */}
           <div className="max-w-4xl mx-auto text-center mb-20">
             <h1 className="text-5xl md:text-6xl font-bold mb-6">
               About <span className="bg-gradient-primary ">EventFlow</span>
             </h1>
-            <p className="text-xl text-muted-foreground leading-relaxed">
+            <p className="text-xl  leading-relaxed">
               We're on a mission to revolutionize how people discover, create, and manage events. 
               Our platform empowers organizers and attendees to create unforgettable experiences.
             </p>
@@ -48,7 +47,7 @@ const About = () => {
           {/* Story */}
           <div className="max-w-4xl mx-auto mb-20">
             <h2 className="text-3xl font-bold mb-6">Our Story</h2>
-            <div className="space-y-4 text-muted-foreground leading-relaxed text-lg">
+            <div className="space-y-4 leading-relaxed text-lg">
               <p>
                 EventFlow was born from a simple observation: event management shouldn't be complicated. 
                 Whether you're organizing a small workshop or a large conference, you deserve tools that 
@@ -71,7 +70,7 @@ const About = () => {
           <div className="mb-20">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold mb-4">Our Values</h2>
-              <p className="text-xl text-muted-foreground">
+              <p className="text-xl ">
                 The principles that guide everything we do
               </p>
             </div>
@@ -93,7 +92,7 @@ const About = () => {
           </div>
 
           {/* Stats */}
-          <div className="bg-gradient-hero rounded-2xl p-12 text-center">
+          {/* <div className="bg-gradient-hero rounded-2xl p-12 text-center">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
               <div className="text-primary-foreground">
                 <p className="text-5xl font-bold mb-2">10K+</p>
@@ -108,7 +107,7 @@ const About = () => {
                 <p className="text-lg opacity-90">Countries Worldwide</p>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
 
