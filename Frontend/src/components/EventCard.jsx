@@ -22,14 +22,16 @@ const EventCard = ({
   const handleViewDetails = () => {
     navigate(`/events/${id}`); 
   };
-
+  const imageUrl = image 
+  ? `http://localhost:5000${image}` 
+  : null;
   return (
     <div className="max-w-sm rounded-2xl overflow-hidden shadow-lg bg-transparent border border-gray-500 font-[poppinsRegular]">
       {/* Event Image */}
       <div className="relative">
         <img
           className="w-full h-48 object-cover"
-          src={image || "/event-image.jpg"}
+          src={imageUrl}
           alt={title || "Event"}
         />
         <span className="absolute top-3 left-3 bg-white/70 text-gray-600 text-xs font-semibold px-3 py-1 rounded-full">

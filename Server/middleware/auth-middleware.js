@@ -1,4 +1,3 @@
-// middleware/auth.js
 import jwt from "jsonwebtoken";
 import User from "../models/user.model.js";
 import 'dotenv/config'
@@ -10,7 +9,7 @@ export const verifyToken = async (req, res, next) => {
 
   try {
     const decoded = jwt.verify(token, process.env.JWT_SECRET);
-    req.user = await User.findById(decoded.id); // attach user info to request
+    req.user = await User.findById(decoded.id || decoded._id); // attach user info to request
     if (!req.user) return res.status(401).json({ message: "User not found" });
     next();
   } catch (error) {

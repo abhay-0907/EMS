@@ -24,6 +24,7 @@ app.use(cors(
 
 app.use('/user',userRoute)
 app.use("/event", eventRoute);
+app.use("/uploads", express.static("uploads"));
 app.use("/profile", profileRoute);
 
 const start = async() => {

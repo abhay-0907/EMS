@@ -70,6 +70,11 @@ const Login = () => {
         Sign up
       </Link>
     </div>
+    <div className="text-right mt-4 text-gray-600">
+      <Link to="/" className="text-blue-500 font-semibold hover:underline">
+       Go-to Home
+      </Link>
+    </div>
   </div>
 </div>
   );

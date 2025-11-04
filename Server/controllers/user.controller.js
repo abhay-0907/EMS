@@ -53,9 +53,8 @@ export const login = async (req, res) => {
         }
         const payload = {
             id: existingUser._id,
-            username: existingUser.username,
             email: existingUser.email,
-            role: existingUser.role
+            
         }
 
         const token = jwt.sign(payload, process.env.JWT_SECRET, { expiresIn: "1h" });
@@ -64,8 +63,6 @@ export const login = async (req, res) => {
             token,
             user: {
                 _id: existingUser._id,
-                username: existingUser.username,
-                role: existingUser.role,
                 email: existingUser.email,
             },
         });
