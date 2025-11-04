@@ -14,7 +14,7 @@ const Events = () => {
   const [loading, setLoading] = useState(true);
 
   const { user } = useContext(AuthContext);
-  
+  console.log(events)
 
   const categories =  ["All", "Conference", "Workshop", "Meetup", "Webinar", "Festival", "Other"];
 

@@ -1,7 +1,10 @@
 import Event from "../models/event.model.js";
 export const createEvent = async (req, res) => {
   try {
-    const { title, description, date, time, location, category, image, organizer, price, seatsAvailable } = req.body;
+    const { title, description, date, time, location, category, organizer, price, seatsAvailable } = req.body;
+    
+    const imageUrl = req.file ? `/uploads/${req.file.filename}` : null;
+
 
     const newEvent = await Event.create({
       title,
@@ -10,11 +13,11 @@ export const createEvent = async (req, res) => {
       time,
       location,
       category,
-      image,
+      image: imageUrl,
       organizer,
       price,
       seatsAvailable,
-      createdBy: req.user.id, // logged-in user
+      createdBy: req.user._id, // logged-in user
       participants: []        // initialize participants array
     });
 
