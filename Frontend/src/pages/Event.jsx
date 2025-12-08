@@ -1,11 +1,11 @@
 import React, { useState, useEffect, useContext } from "react";
-import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import EventCard from "../components/EventCard";
 import { Search } from "lucide-react";
 import { AuthContext } from "../contexts/AuthContext";
 import API from "../api/axios";
 
+import Navbar from "../components/Navbar/Index";
 
 const Events = () => {
   const [searchQuery, setSearchQuery] = useState("");
@@ -52,7 +52,7 @@ const Events = () => {
 
   return (
     <div className="min-h-screen font-[poppinsRegular]">
-      <Navbar />
+     
 
       <div className="pt-24 pb-20 container mx-auto px-4">
         {/* Header */}
@@ -106,7 +106,7 @@ const Events = () => {
 
         {/* Events Grid */}
         {filteredEvents.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="flex flex-col md:grid md:grid-cols-2 lg:grid-cols-3 gap-8 items-center md:items-stretch">
             {filteredEvents.map((event) => (
               <EventCard
                 key={event._id}
@@ -134,7 +134,7 @@ const Events = () => {
         )}
       </div>
 
-      <Footer />
+      
     </div>
   );
 };

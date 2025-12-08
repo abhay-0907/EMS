@@ -1,10 +1,11 @@
 import { useParams, Link, useNavigate } from "react-router-dom";
 import { useContext, useEffect, useState } from "react";
-import Navbar from "../components/Navbar"; 
+
 import Footer from "../components/Footer"; 
 import { Calendar, MapPin, Users, Clock } from "lucide-react";
 import { AuthContext } from "../contexts/AuthContext";
 import API from "../api/axios";
+import Navbar from "../components/Navbar/Index";
 
 
 const EventDetail = () => {
